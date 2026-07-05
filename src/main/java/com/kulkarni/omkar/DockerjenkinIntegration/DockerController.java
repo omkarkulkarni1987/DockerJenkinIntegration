@@ -8,7 +8,7 @@ public class DockerController {
 	
 	@RequestMapping(value="/docker-jenkin")
 	public String demo(){		
-		return "Docker Jenkin Integration is Running...";
+		return "Docker Jenkin Integration is Running....";
 	}
 
 }
